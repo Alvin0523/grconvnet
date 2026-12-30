@@ -2,6 +2,10 @@
 
 AIRBOT Play arm · RGB-D camera · 10 objects · GR-ConvNet v2 + Jacquard V2
 
+A robot arm picks up 10 different objects as fast as it can. GR-ConvNet v2, trained on Jacquard V2, finds the grasp from depth images. The pipeline was tested in MuJoCo (DISCOVERSE) before running on the real AIRBOT Play arm with a RealSense D435i.
+
+HKUST ELEC4260 course competition. Write-up: [alvin0523.github.io](https://alvin0523.github.io/projects/grconvnet-grasping/)
+
 ---
 
 ## Workspace Structure
